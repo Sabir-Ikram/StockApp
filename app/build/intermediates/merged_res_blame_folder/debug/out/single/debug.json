@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\anim_item_layout_animation.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\anim\\item_layout_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\anim_item_fall_down.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\anim\\item_fall_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\anim_shake.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\anim\\shake.xml"
+    },
+    {
+        "merged": "com.example.stockapp-merged_res-29:/layout_item_product.xml.flat",
+        "source": "com.example.stockapp-main-31:/layout/item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-merged_res-29:\\layout_dialog_update_product.xml.flat",
+        "source": "C:\\Users\\sabir\\.gradle\\daemon\\7.5\\com.example.stockapp-main-31:\\layout\\dialog_update_product.xml"
+    },
+    {
+        "merged": "com.example.stockapp-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.example.stockapp-main-31:/layout/activity_main.xml"
+    }
+]
